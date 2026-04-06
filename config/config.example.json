@@ -1,0 +1,32 @@
+{
+  "llm": {
+    "provider": "custom model",
+    "model": "model_name_here",
+    "base_url": "base_url_here",
+    "max_tokens": 4096,
+    "temperature": 0.3
+  },
+  "scheduler": {
+    "interval_minutes": 15,
+    "deadline_warning_hours": 24
+  },
+  "execution": {
+    "max_retries": 3,
+    "sandbox_path": "sandbox/workspace",
+    "allow_file_write": true,
+    "allow_code_execution": true
+  },
+  "telegram": {
+    "bot_token": "your_bot_token_here",
+    "chat_id": "your_chat_id_here"
+  },
+  "safety": {
+    "forbidden_paths": [
+      "/etc", "/sys", "/bin", "/usr", "~/.ssh",
+    "C:\\Windows\\System32",
+    "C:\\Windows\\System",
+    "C:\\Windows\\WinSxS"
+],
+    "require_confirmation": true
+  }
+}
